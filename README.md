@@ -18,11 +18,17 @@ Simplified Chinese · Converted from Traditional Chinese
 
 我更喜欢官网提供的繁体中文译本，尤其是对白的语气和物品描述的措辞。于是我把它转成了简体字，保留原译本的用词和句式。喜欢这套译文、又习惯读简体字的玩家，可以直接试试。
 
-| 内容 | 繁体原文 | 游戏内简体显示 |
-|---|---|---|
-| 本篇物品 | 由古老合金打造的像素化護臂。 | 由古老合金打造的像素化护臂。 |
-| DLC 对白 | 於是，世界恢復了平衡。 | 于是，世界恢复了平衡。 |
-| 菜单 | 武器與盾牌 | 武器与盾牌 |
+<a id="comparison"></a>
+### 译文对照 · Translation comparison
+
+| 内容 / Context | 官方简中 / In-game Simplified | 繁中原文 / Traditional | 本包简中 / This pack |
+|---|---|---|---|
+| 本篇对白 / Dialogue | 行动成就英雄。 | 英雄以行動證明己身。 | **英雄以行动证明己身。** |
+| 物品描述 / Item | 正在像素化的护腕，用一种古代合金锻造而成。 | 由古老合金打造的像素化護臂。 | **由古老合金打造的像素化护臂。** |
+| DLC 对白 / DLC dialogue | 这么说，平衡已经恢复。 | 於是，世界恢復了平衡。 | **于是，世界恢复了平衡。** |
+| 菜单 / Menu | 武器和盾牌 | 武器與盾牌 | **武器与盾牌** |
+
+每行按同一文本键匹配。官方简中和繁中原文取自 Steam 版游戏内置文本（Build 21388117），本包简中取自 v1.0.0 发布包。
 
 ### 安装 · Windows
 
@@ -44,7 +50,7 @@ Simplified Chinese · Converted from Traditional Chinese
 <a id="en"></a>
 ## English · Traditional Chinese wording in Simplified characters
 
-I prefer the dialogue and item descriptions in the Traditional Chinese translation available from the game's official website. I converted that version to Simplified Chinese so readers can keep its phrasing and terminology while using familiar characters. The examples above come from the pack.
+I prefer the dialogue and item descriptions in the Traditional Chinese translation available from the game's official website. I converted that version to Simplified Chinese so readers can keep its phrasing and terminology while using familiar characters. [Compare the translations](#comparison) side by side. Each row matches the same text key across the built-in Simplified and Traditional Chinese translations (Steam build 21388117) and this pack (v1.0.0).
 
 ### Install on Windows
 
